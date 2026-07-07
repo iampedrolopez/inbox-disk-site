@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inbox Disk — Privacy Policy</title>
+  <style>
+    :root { --bg: #0e0e10; --fg: #e4e4e7; --muted: #8b8b94; --accent: #6d9cff; --surface: #1a1a1f; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; padding: 2rem 1.5rem; max-width: 680px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    .subtitle { color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; margin-bottom: 0.5rem; }
+    p, li { font-size: 0.95rem; color: var(--fg); }
+    p { margin-bottom: 0.75rem; }
+    ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card { background: var(--surface); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    .card h3 { font-size: 0.95rem; margin-bottom: 0.4rem; }
+    .card p { margin-bottom: 0; font-size: 0.9rem; }
+    .footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #2a2a30; color: var(--muted); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Inbox Disk · Chrome Extension · Last updated March 25, 2026</p>
+
+<h2>What Inbox Disk does</h2>
+<p>Inbox Disk is a Chrome extension that visualizes which senders and domains consume the most space in your Gmail inbox. It helps you understand your inbox footprint at a glance.</p>
+
+<h2>What data we access</h2>
+<p>Inbox Disk requests <strong>read-only</strong> access to your Gmail account via the <code>gmail.readonly</code> OAuth scope. This allows the extension to read message metadata (sender, date, size, thread ID) and headers. Inbox Disk does not read, store, or display message bodies or attachments.</p>
+
+<h2>Google API Services User Data Policy Compliance</h2>
+<p>Inbox Disk's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Where your data is stored</h2>
+
+<div class="card">
+  <h3>Locally, on your device — nowhere else.</h3>
+  <p>All inbox data is stored in your browser's IndexedDB. Nothing is uploaded to any server, cloud service, or third party. There is no backend, no analytics, and no telemetry.</p>
+</div>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>We do <strong>not</strong> upload your email data to any server.</li>
+  <li>We do <strong>not</strong> sell, share, or transfer your data to third parties.</li>
+  <li>We do <strong>not</strong> use your data for advertising, profiling, or AI/ML training.</li>
+  <li>We do <strong>not</strong> read email bodies or attachment contents.</li>
+  <li>We do <strong>not</strong> collect usage analytics or telemetry.</li>
+</ul>
+
+<h2>How to delete your data</h2>
+<p>You can delete all locally stored data at any time:</p>
+<ul>
+  <li>Open the Inbox Disk side panel on Gmail.</li>
+  <li>Go to <strong>Settings</strong>.</li>
+  <li>Click <strong>Clear Local Cache</strong>.</li>
+</ul>
+<p>Uninstalling the extension also removes all stored data from your browser.</p>
+
+<h2>How to disconnect Gmail access</h2>
+<p>In <strong>Settings</strong>, click <strong>Disconnect</strong>. This revokes the OAuth token. You can also revoke access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions page</a>.</p>
+
+<h2>Permissions explained</h2>
+<ul>
+  <li><strong>identity</strong> — used to authenticate with your Google account via Chrome's built-in OAuth flow.</li>
+  <li><strong>sidePanel</strong> — allows the extension to display its interface in Chrome's side panel.</li>
+  <li><strong>storage</strong> — used to persist local preferences.</li>
+  <li><strong>gmail.googleapis.com</strong> — required to fetch inbox message metadata from the Gmail API.</li>
+  <li><strong>mail.google.com</strong> — used to activate the side panel only when you're on Gmail.</li>
+</ul>
+
+<h2>Children's privacy</h2>
+<p>Inbox Disk is not directed at children under 13 and does not knowingly collect data from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this URL with a revised date. The extension does not collect contact information, so we cannot notify users directly.</p>
+
+<h2>Contact</h2>
+<p>For questions or support, contact: <a href="mailto:iampedrolopezf+inboxdisk@gmail.com">iampedrolopezf+inboxdisk@gmail.com</a></p>
+
+<div class="footer">
+  <p>Inbox Disk v1.0.0 · Built by Pedro Lopez</p>
+</div>
+
+</body>
+</html>
